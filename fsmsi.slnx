@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="fsmsi.vcxproj" Id="c48cd053-2dd5-47df-a32d-b0b023da49cb" />
+</Solution>
